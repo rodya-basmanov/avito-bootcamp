@@ -1,0 +1,6 @@
+# данные и прогнозы не храним в репозитории
+*.csv
+*.csv.gz
+submission-top10.txt
+diag/
+.ipynb_checkpoints/
